@@ -37,7 +37,6 @@ RUSTDOCFLAGS="--cfg doc_cfg" cargo +nightly doc --features=nightly --all --no-de
 
 ### Faster builds
 
-(Note: this advice may be outdated.)
 
 People variously complain that Rust / KAS is slow to compile, and they have a
 point: just recompiling the `gallery` example takes over six seconds on a 5800X!
