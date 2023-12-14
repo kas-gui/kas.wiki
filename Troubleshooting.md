@@ -20,18 +20,18 @@ To prefer use of a discrete GPU over integrated graphics, set:
 export KAS_POWER_PREFERENCE=HighPerformance
 ```
 
-### Invalid `WidgetId`
+### Invalid widget `Id`
 
 If you see an error like this when the mouse is moved over a widget:
 ```
-thread 'main' panicked at 'WidgetId::eq: invalid id', crates/kas-core/src/core/widget_id.rs:544:62
+thread 'main' panicked at 'Id::eq: invalid id', crates/kas-core/src/core/widget_id.rs:544:62
 note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace
 ```
 The most likely cause is that this widget is stored as a field of a parent
 widget, and should have `#[widget]` on that field.
 
-Why: `WidgetId` identifiers are assigned during configuration. In debug builds,
-attempting to compare against an unassigned `WidgetId` will panic with the above
+Why: `Id` identifiers are assigned during configuration. In debug builds,
+attempting to compare against an unassigned `Id` will panic with the above
 message. Configuration happens on child widgets automatically, but in order to
 know that this field is a child widget, the `#[widget]` attribute is required.
 (Note: it *is* valid for non-widgets to appear in a widget's layout, and these
