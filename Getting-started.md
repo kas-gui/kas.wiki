@@ -1,6 +1,6 @@
 ### Dependencies
 
-KAS requires a [Rust](https://www.rust-lang.org/) compiler, version (MSRV) 1.58 or greater.
+KAS requires a [Rust](https://www.rust-lang.org/) compiler, version (MSRV) 1.66 or greater.
 Using the **nightly** channel does have a few advantages:
 
 -   Procedural macros can only emit warnings using nightly `rustc`.
@@ -10,7 +10,7 @@ Using the **nightly** channel does have a few advantages:
 
 #### Linux libraries
 
-Install dependencies (glslc and harfbuzz are optional):
+You don't need to install anything, unless you want to write GLSL shaders or use HarfBuzz. But, in case you do:
 ```sh
 # For Ubuntu:
 sudo apt-get install build-essential git libxcb-shape0-dev libxcb-xfixes0-dev libharfbuzz-dev
