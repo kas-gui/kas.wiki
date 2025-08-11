@@ -1,6 +1,3 @@
-Troubleshooting
-=======
-
 ### Graphics
 
 At the time of writing, KAS only supports GPU-accelerated rendering via [WGPU](https://github.com/gfx-rs/wgpu)
