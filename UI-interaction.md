@@ -1,3 +1,5 @@
+## Pointers
+
 ### Mouse
 
 Kas should support all common mouse interactions. It also has some additions:
@@ -9,7 +11,13 @@ Kas should support all common mouse interactions. It also has some additions:
 
 Kas should support common touch interactions, though this is not well tested.
 
-### Keyboard
+### Kinetic scrolling
+
+This is available with both mouse and touch scrolling based on estimated mouse/touch velocity. Decay speed is configurable (absolute and relative components).
+
+Click+drag on already-moving panes is has unusual behaviour: motion is accelerated based on the drag distance and direction, but still decays.
+
+## Keyboard
 
 The UI supports navigation using the <kbd>Tab</kbd> key, but does not yet support navigation groups ([#524](https://github.com/kas-gui/kas/issues/524)).
 
