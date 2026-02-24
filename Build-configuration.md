@@ -4,6 +4,8 @@ Size optimizations
 To reduce binary size, add this to your `Cargo.toml`:
 ```toml
 [profile.release]
+codegen-units = 1
+lto = true
 strip = true
 opt-level = "z"
 ```
