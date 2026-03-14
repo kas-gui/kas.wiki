@@ -10,6 +10,8 @@ strip = true
 opt-level = "z"
 ```
 
+This configuration slows down compilation, but results in smaller executables (more information [here](https://github.com/kas-gui/kas/issues/671)).
+
 You might also consider using feature `dynamic` if wishing to ship multiple
 binaries with shared libraries (Rust's `libstd` and `libkas_dylib`); note
 however that these are not ABI-stable.
